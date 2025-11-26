@@ -1,0 +1,121 @@
+<!-- DEVELOPER: Daniel Ivanushkin, IS117-005, Fall 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact – Synapse Ecosystem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Synapse Ecosystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="neuroband.html">NeuroBand</a></li>
+                        <li><a class="dropdown-item" href="clariolens.html">ClarioLens</a></li>
+                        <li><a class="dropdown-item" href="synapseos.html">SynapseOS</a></li>
+                        <li><a class="dropdown-item" href="holohome.html">HoloHome</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-5">
+    <div class="container">
+        <h1 class="mb-4">Contact Us</h1>
+        <p class="mb-4">
+            Have questions about NeuroBand, ClarioLens, SynapseOS, or HoloHome?
+            Fill out the form below and a member of our team will get back to you.
+        </p>
+
+        <div class="card contact-form">
+            <div class="card-body">
+                <form id="contactForm" method="post" action="#">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label" for="firstName">First Name</label>
+                            <input type="text" class="form-control" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label" for="lastName">Last Name</label>
+                            <input type="text" class="form-control" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="product">Product</label>
+                        <select class="form-select" id="product" name="product">
+                            <option value="">General Question</option>
+                            <option value="NeuroBand">NeuroBand</option>
+                            <option value="ClarioLens">ClarioLens</option>
+                            <option value="SynapseOS">SynapseOS</option>
+                            <option value="HoloHome">HoloHome</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="subject">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+
+                <div id="contactFeedback" class="mt-3 text-success" style="display:none;">
+                    Thank you for your message! This demo contact form does not actually send emails,
+                    but your input was captured successfully.
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container text-center">
+        &copy; <span id="year"></span> Synapse Ecosystem. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('contactFeedback').style.display = 'block';
+        this.reset();
+    });
+</script>
+</body>
+</html>

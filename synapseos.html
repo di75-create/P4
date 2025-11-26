@@ -1,0 +1,148 @@
+<!-- DEVELOPER: Daniel Ivanushkin, IS117-005, Fall 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SynapseOS – Synapse Ecosystem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Synapse Ecosystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="neuroband.html">NeuroBand</a></li>
+                        <li><a class="dropdown-item" href="clariolens.html">ClarioLens</a></li>
+                        <li><a class="dropdown-item active" href="synapseos.html">SynapseOS</a></li>
+                        <li><a class="dropdown-item" href="holohome.html">HoloHome</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-5">
+    <div class="container clearfix">
+        <section class="float-section">
+            <h1>SynapseOS</h1>
+            <p class="lead">
+                SynapseOS is the intelligent operating system at the heart of the Synapse Ecosystem.
+                It connects NeuroBand, ClarioLens, and HoloHome into a single adaptive platform that
+                learns from your routines and optimizes your digital and physical environment.
+            </p>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Why SynapseOS?</h3>
+                    <p class="card-text">
+                        Instead of juggling dozens of disconnected apps and settings, SynapseOS acts as
+                        your personal conductor, orchestrating every device and experience around you.
+                        It understands context — where you are, what you’re doing, and how you’re feeling —
+                        and then quietly adjusts the world to fit.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Key Features</h3>
+                    <ul class="mb-0">
+                        <li><strong>Cognitive Sync:</strong> Integrates NeuroBand brainwave data to infer focus, stress, and energy levels.</li>
+                        <li><strong>Adaptive UI:</strong> Automatically simplifies or expands interfaces based on your current cognitive load.</li>
+                        <li><strong>Unified Device Control:</strong> Seamless control of wearables, AR glasses, and smart home devices in a single dashboard.</li>
+                        <li><strong>Routine Intelligence:</strong> Learns your schedule and suggests automations for work, wellness, and sleep.</li>
+                        <li><strong>Privacy Guard:</strong> On-device processing for the most sensitive activity and biometric data.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Tech Specs</h3>
+            <ul>
+                <li>Platform: Cloud-connected OS with on-device agents</li>
+                <li>Integration: Native support for NeuroBand, ClarioLens, and HoloHome</li>
+                <li>APIs: REST and WebSocket APIs for third-party developers</li>
+                <li>Security: End-to-end encryption, hardware-anchored identity</li>
+                <li>Updates: Continuous over-the-air updates with rollback support</li>
+            </ul>
+        </section>
+
+        <aside class="float-aside">
+            <div class="card mb-3">
+                <img src="images/synapseos.png"
+                     class="card-img-top" alt="Person wearing a head-mounted display">
+                <div class="card-body">
+                    <h5 class="card-title">License from $199</h5>
+                    <p class="card-text">
+                        Includes 1-year access to Synapse Cloud services and ecosystem integrations.
+                    </p>
+                    <button
+                            type="button"
+                            class="btn btn-primary w-100 add-to-cart"
+                            data-product-id="synapseos-license"
+                            data-product-name="SynapseOS License"
+                            data-product-price="199.00">
+                        Purchase License
+                    </button>
+                </div>
+            </div>
+
+            <div class="card mb-3">
+                <div class="card-header">Use Cases</div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>Automatically dim lights and reduce notifications when deep focus is detected.</li>
+                        <li>Show only essential information in ClarioLens during presentations or driving.</li>
+                        <li>Trigger HoloHome scenes for movie nights, workouts, or morning briefings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Works With</div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>NeuroBand (v2.0 and later)</li>
+                        <li>ClarioLens (all models)</li>
+                        <li>HoloHome hub</li>
+                        <li>Most major smart home ecosystems*</li>
+                    </ul>
+                    <small class="text-muted">*Compatibility varies by region and manufacturer.</small>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    <div class="container text-center">
+        &copy; <span id="year"></span> Synapse Ecosystem. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

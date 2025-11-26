@@ -1,0 +1,193 @@
+<!-- DEVELOPER: Daniel Ivanushkin, IS117-005, Fall 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Synapse Ecosystem – Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Synapse Ecosystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="neuroband.html">NeuroBand</a></li>
+                        <li><a class="dropdown-item" href="clariolens.html">ClarioLens</a></li>
+                        <li><a class="dropdown-item" href="synapseos.html">SynapseOS</a></li>
+                        <li><a class="dropdown-item" href="holohome.html">HoloHome</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="checkout.html">Checkout</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <header class="hero">
+        <div class="container">
+            <h1>Redefine Innovation. Experience the Future Today.</h1>
+            <p class="lead">
+                Discover our next-generation devices designed to blend power, beauty, and simplicity.
+                Explore a connected ecosystem powered by SynapseOS, NeuroBand, ClarioLens, and HoloHome.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="checkout.html" class="btn btn-primary btn-lg">Shop Now</a>
+                <a href="#products" class="btn btn-outline-light btn-lg btn-learn-more">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-4 text-center">Featured Products</h2>
+
+            <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center">
+                            <div class="card product-card" style="width: 20rem;">
+                                <img src="images/neuroband.png" class="card-img-top" alt="NeuroBand wearable on wrist">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NeuroBand</h5>
+                                    <p class="card-text">A wearable that tracks brainwaves to optimize focus and mood.</p>
+                                    <a href="neuroband.html" class="btn btn-primary">View Product</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <div class="card product-card" style="width: 20rem;">
+                                <img src="images/clariolens.png" class="card-img-top" alt="Person wearing glasses and holding a mug">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">ClarioLens</h5>
+                                    <p class="card-text">AR glasses that project real-time information into your field of view.</p>
+                                    <a href="clariolens.html" class="btn btn-primary">View Product</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <div class="card product-card" style="width: 20rem;">
+                                <img src="images/holohome.png" class="card-img-top" alt="Holographic smart home model on a table">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">HoloHome</h5>
+                                    <p class="card-text">A holographic smart home hub powered by SynapseOS.</p>
+                                    <a href="holohome.html" class="btn btn-primary">View Product</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5">
+        <div class="container clearfix">
+            <section class="float-section">
+                <h2>The Synapse Ecosystem</h2>
+                <p>
+                    Our products are designed to work together as a unified, intelligent ecosystem.
+                    NeuroBand reads your brainwave activity, ClarioLens displays only the most relevant
+                    information, SynapseOS coordinates all of your devices, and HoloHome brings it
+                    all into your physical space through 3D holograms.
+                </p>
+
+                <div class="float-div card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">NeuroBand</h5>
+                        <p class="card-text">Real-time brainwave tracking and adaptive environment control.</p>
+                        <a href="neuroband.html" class="card-link">Learn more</a>
+                    </div>
+                </div>
+
+                <div class="float-div card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">ClarioLens</h5>
+                        <p class="card-text">AR glasses that show what matters, synced with your cognitive state.</p>
+                        <a href="clariolens.html" class="card-link">Learn more</a>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="float-aside">
+                <div class="card mb-3">
+                    <div class="card-header">
+                        Connected Experience
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">
+                            When combined, these devices form a digital twin of your habits, routines,
+                            and preferences—optimizing your day without overwhelming you.
+                        </p>
+                        <a href="synapseos.html" class="btn btn-outline-primary btn-sm">Explore SynapseOS</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        Ready to Get Started?
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Build your ideal setup and complete your purchase on the checkout page.</p>
+                        <a href="checkout.html" class="btn btn-primary btn-sm">Go to Checkout</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container text-center">
+        &copy; <span id="year"></span> Synapse Ecosystem. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

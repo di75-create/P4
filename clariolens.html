@@ -1,0 +1,121 @@
+<!-- DEVELOPER: Daniel Ivanushkin, IS117-005, Fall 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ClarioLens – Synapse Ecosystem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Synapse Ecosystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="neuroband.html">NeuroBand</a></li>
+                        <li><a class="dropdown-item active" href="clariolens.html">ClarioLens</a></li>
+                        <li><a class="dropdown-item" href="synapseos.html">SynapseOS</a></li>
+                        <li><a class="dropdown-item" href="holohome.html">HoloHome</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-5">
+    <div class="container clearfix">
+        <section class="float-section">
+            <h1>ClarioLens</h1>
+            <p class="lead">
+                A new generation of augmented reality eyewear that brings the digital world
+                into perfect harmony with your surroundings. When paired with NeuroBand,
+                ClarioLens ensures you see only what matters—exactly when it matters.
+            </p>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Key Features</h3>
+                    <ul class="mb-0">
+                        <li>Real-time AR projection of essential information.</li>
+                        <li>Cognitive sync with NeuroBand to limit distractions.</li>
+                        <li>Adaptive focus display with intelligent optics.</li>
+                        <li>Voice and gesture control for hands-free interaction.</li>
+                        <li>Cloud-connected intelligence across devices.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Tech Specs</h3>
+            <ul>
+                <li>Display: Dual micro-OLED AR projection lenses</li>
+                <li>Sensors: Eye-tracking, ambient light, spatial positioning</li>
+                <li>Battery: Up to 10 hours active use</li>
+                <li>Weight: 78 g</li>
+                <li>Connectivity: Bluetooth 6.0, Wi-Fi, NeuroSync protocol</li>
+            </ul>
+        </section>
+
+        <aside class="float-aside">
+            <div class="card mb-3">
+                <img src="images/clariolens.png" class="card-img-top" alt="Person wearing glasses and holding a mug">
+                <div class="card-body">
+                    <h5 class="card-title">Starting at $799</h5>
+                    <p class="card-text">Available in Slate Black, Frost Silver, and Horizon Blue.</p>
+                    <button
+                            type="button"
+                            class="btn btn-primary w-100 add-to-cart"
+                            data-product-id="clariolens"
+                            data-product-name="ClarioLens"
+                            data-product-price="799.00">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">In the Box</div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>ClarioLens AR glasses</li>
+                        <li>Wireless charging dock</li>
+                        <li>Protective case</li>
+                        <li>Cleaning cloth & setup guide</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    <div class="container text-center">
+        &copy; <span id="year"></span> Synapse Ecosystem. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

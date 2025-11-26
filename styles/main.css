@@ -1,0 +1,113 @@
+/* DEVELOPER Daniel Ivanushkin, IS117-005, Fall 2025 */
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 72px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #111827, #0f172a);
+    color: #f9fafb;
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.hero h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero p.lead {
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.float-section {
+    float: left;
+    width: 70%;
+    margin-bottom: 1.5rem;
+}
+
+.float-aside {
+    float: right;
+    width: 28%;
+    margin-bottom: 1.5rem;
+}
+
+.float-div {
+    float: left;
+    width: 48%;
+    margin: 1%;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+footer {
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+.contact-form {
+    max-width: 700px;
+}
+
+@media (max-width: 768px) {
+    .float-section,
+    .float-aside,
+    .float-div {
+        float: none;
+        width: 100%;
+    }
+
+    .hero {
+        text-align: left;
+    }
+}
+
+.cart-banner {
+    position: fixed;
+    top: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1080;
+    display: none;
+    min-width: 260px;
+    text-align: center;
+}
+
+.cart-banner.show {
+    display: block;
+}
+
+.btn-learn-more {
+    color: #212529 !important;
+    border-color: #fff !important;
+    background-color: transparent;
+}
+
+.btn-learn-more:hover {
+    color: #212529 !important;
+    background-color: #ffffff !important;
+}

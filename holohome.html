@@ -1,0 +1,150 @@
+<!-- DEVELOPER: Daniel Ivanushkin, IS117-005, Fall 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HoloHome – Synapse Ecosystem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Synapse Ecosystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="neuroband.html">NeuroBand</a></li>
+                        <li><a class="dropdown-item" href="clariolens.html">ClarioLens</a></li>
+                        <li><a class="dropdown-item" href="synapseos.html">SynapseOS</a></li>
+                        <li><a class="dropdown-item active" href="holohome.html">HoloHome</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-5">
+    <div class="container clearfix">
+        <section class="float-section">
+            <h1>HoloHome</h1>
+            <p class="lead">
+                HoloHome is your holographic smart home hub — a central device that projects
+                a living 3D interface into your space, powered by SynapseOS. Control your entire
+                environment with gestures, voice, or integrated NeuroBand and ClarioLens input.
+            </p>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Immersive Control for Every Room</h3>
+                    <p class="card-text">
+                        Traditional smart home apps hide your home behind menus and settings.
+                        HoloHome brings it all into the open. See a 3D model of your space,
+                        glance at device statuses, and adjust scenes with intuitive movements —
+                        no screens required.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Key Features</h3>
+                    <ul class="mb-0">
+                        <li><strong>3D Holographic Interface:</strong> Project a responsive control center into your living room, office, or studio.</li>
+                        <li><strong>Scene Automations:</strong> Combine lighting, climate, audio, and displays into one-touch (or no-touch) scenes.</li>
+                        <li><strong>Presence Awareness:</strong> Detects who is in the room to personalize lighting, media, and notifications.</li>
+                        <li><strong>SynapseOS Integration:</strong> Uses your cognitive and activity patterns to choose the right mode at the right time.</li>
+                        <li><strong>Multi-User Profiles:</strong> Automatically switches preferences when different household members enter the space.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Tech Specs</h3>
+            <ul>
+                <li>Projection: Volumetric light-field emitter (up to 1.5m tall display area)</li>
+                <li>Sensors: Depth sensing, motion tracking, ambient light, microphone array</li>
+                <li>Audio: Spatial speaker system with beamforming voice pickup</li>
+                <li>Connectivity: Wi-Fi 6E, Ethernet, Bluetooth 6.0, Zigbee / Thread bridge</li>
+                <li>Power: 100–240 V AC, energy-optimized idle mode</li>
+            </ul>
+        </section>
+
+        <aside class="float-aside">
+            <div class="card mb-3">
+                <img src="images/holohome.png"
+                     class="card-img-top" alt="Holographic smart home model on a table">
+
+                <div class="card-body">
+                    <h5 class="card-title">Starting at $1,199</h5>
+                    <p class="card-text">
+                        Includes HoloHome hub, setup stand, and 1-year SynapseOS Home license.
+                    </p>
+                    <button
+                            type="button"
+                            class="btn btn-primary w-100 add-to-cart"
+                            data-product-id="holohome"
+                            data-product-name="HoloHome"
+                            data-product-price="1199.00">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card mb-3">
+                <div class="card-header">Perfect With</div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>NeuroBand for stress-aware lighting and climate control.</li>
+                        <li>ClarioLens for synchronized AR overlays of your HoloHome scenes.</li>
+                        <li>SynapseOS routines for mornings, work sessions, and evenings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Installation</div>
+                <div class="card-body">
+                    <p class="card-text">
+                        HoloHome works best when placed on a stable surface with at least two meters
+                        of clear space in front of it. Guided setup walks you through scanning your room
+                        and mapping your devices.
+                    </p>
+                    <a href="contact.html" class="btn btn-outline-primary btn-sm w-100">
+                        Schedule a Consultation
+                    </a>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    <div class="container text-center">
+        &copy; <span id="year"></span> Synapse Ecosystem. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
